@@ -104,6 +104,7 @@ export const CONVOAI_GUIDE_PAGES = {
     'models/avatar/generic',
     'models/avatar/heygen',
     'models/avatar/lemonslice',
+    'models/avatar/ojin',
     'models/avatar/protoface',
     'models/avatar/tavus',
     'reference/pricing',
